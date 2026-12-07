@@ -9,23 +9,15 @@ After setup, it is recommended you update this README to describe your custom im
 > [!WARNING]  
 > [This is an experimental feature](https://www.fedoraproject.org/wiki/Changes/OstreeNativeContainerStable), try at your own discretion.
 
-To rebase an existing atomic Fedora installation to the latest build:
+To rebase an existing atomic Fedora installation to the latest build (System will reboot):
 
 - First rebase to the unsigned image, to get the proper signing keys and policies installed:
   ```
-  bootc switch ghcr.io/pliveyns/niridux:latest
+  bootc switch --apply ghcr.io/pliveyns/niridux:latest
   ```
-- Reboot to complete the rebase:
+- Then rebase to the signed image, like so (System will reboot):
   ```
-  systemctl reboot
-  ```
-- Then rebase to the signed image, like so:
-  ```
-  bootc switch --enforce-container-sigpolicy ghcr.io/pliveyns/niridux:latest
-  ```
-- Reboot again to complete the installation
-  ```
-  systemctl reboot
+  bootc switch --enforce-container-sigpolicy --apply ghcr.io/pliveyns/niridux:latest
   ```
 
 The `latest` tag will automatically point to the latest build. That build will still always use the Fedora version specified in `recipe.yml`, so you won't get accidentally updated to the next major version.
