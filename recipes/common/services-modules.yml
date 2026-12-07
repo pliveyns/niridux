@@ -5,6 +5,7 @@ modules:
       enabled:
         - oo7-portal
         - oo7-daemon
+        - udiskie.service
 
   - type: systemd
     system:
