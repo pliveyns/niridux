@@ -5,3 +5,64 @@ modules:
       - source: system
         destination: /
 
+  # Universal Blue packages
+  - type: dnf
+    repos:
+      cleanup: true
+      copr:
+        - ublue-os/packages
+    install:
+      packages:
+        - uupd
+        - ublue-setup-services
+        - ublue-os-udev-rules
+        - ublue-os-signing
+        - ublue-os-luks
+        - ublue-os-just
+
+  - type: dnf
+    repos:
+      cleanup: true
+      copr:
+        - lihaohong/yazi
+    install:
+      packages:
+        - yazi
+        - glibc-langpack-en
+        - langpacks-en_GB
+        - distrobox
+        - alacritty
+        - kitty
+        - kitty-terminfo
+        - syncthing
+        - rclone
+        - fzf
+        - just
+        - powerstat
+        - git
+        - wget
+        - NetworkManager-wifi
+        - libglvnd-gles
+        - cifs-utils
+        - usbutils
+        - bluez
+        - adw-gtk3-theme
+        - xdg-utils
+        - neovim
+        - zsh
+        - glib
+        - gvfs-nfs
+        - gvfs-smb
+        - gvfs-goa
+        - gvfs-fuse
+        - udiskie
+        - bats
+        - oo7-portal
+        - pam_oo7
+        - oo7-cli
+
+    remove:
+      packages:
+        - firefox
+        - firefox-langpacks
+
