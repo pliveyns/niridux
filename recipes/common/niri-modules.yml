@@ -8,6 +8,7 @@ modules:
         - duxlabs/dms
         - duxlabs/dux-repo
     install:
+      install-weak-deps: false
       packages:
         - libwayland-server
         - libdisplay-info
