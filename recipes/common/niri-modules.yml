@@ -1,0 +1,38 @@
+modules:
+
+  - type: dnf
+    repos:
+      cleanup: true
+      copr:
+        - yalter/niri
+        - duxlabs/dms
+        - duxlabs/dux-repo
+    install:
+      packages:
+        - libwayland-server
+        - libdisplay-info
+        - libseat
+        - xwayland-satellite
+        - niri
+        - dms
+        - dms-cli
+        - dux-greeter
+        - dux-gop
+        - dux-search
+        - dux-calendar
+        - dux-files
+
+  - type: dnf
+    install:
+      packages:
+        - plymouth
+        - plymouth-system-theme
+        - power-profiles-daemon
+        - cups-pk-helper
+        - fira-code-fonts
+        - kf5-kimageformats
+        - kf6-kimageformats
+        - rsms-inter-fonts
+        - rsms-inter-vf-fonts
+        - cava
+

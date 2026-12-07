@@ -1,0 +1,18 @@
+modules:
+
+  - type: systemd
+    user:
+      enabled:
+        - udiskie.service
+        - oo7-portal
+        - oo7-daemon
+
+  - type: systemd
+    system:
+      enabled:
+        - greetd.service
+    user:
+      enabled:
+        - dms.service
+        - dcal.service
+
