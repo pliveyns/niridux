@@ -57,6 +57,7 @@ modules:
         - gvfs-fuse
         - udiskie
         - bats
+        - gum
         - oo7-portal
         - pam_oo7
         - oo7-cli
