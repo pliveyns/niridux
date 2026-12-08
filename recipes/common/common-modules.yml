@@ -61,6 +61,8 @@ modules:
         - oo7-portal
         - pam_oo7
         - oo7-cli
+        - chezmoi
+        - atuin
 
     remove:
       packages:
