@@ -16,3 +16,8 @@ modules:
         - dms.service
         - dcal.service
 
+  - type: script
+    snippets:
+      - "netbird service install"
+      - "netbird service start"
+
