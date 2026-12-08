@@ -1,0 +1,6 @@
+modules:
+
+  - type: script
+    scripts:
+      - netbird-install.nu
+
