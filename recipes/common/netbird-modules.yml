@@ -2,5 +2,5 @@ modules:
 
   - type: script
     scripts:
-      - netbird-install.nu
+      - netbird-install.sh
 
