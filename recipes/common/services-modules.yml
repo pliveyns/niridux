@@ -19,5 +19,5 @@ modules:
   - type: script
     snippets:
       - "netbird service install || true"
-      - "netbird service start"
+      - "netbird service start || true"
 
