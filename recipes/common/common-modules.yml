@@ -67,3 +67,8 @@ modules:
         - firefox
         - firefox-langpacks
 
+  # Zellij Terminal Multiplexer
+  - type: script
+    scripts:
+      - zellij-install.sh
+
