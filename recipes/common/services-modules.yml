@@ -16,3 +16,8 @@ modules:
         - dms.service
         - dcal.service
 
+  - type: script
+    scripts:
+      - bootc-update-policy.sh
+      - bootc-sudo-access.sh
+
