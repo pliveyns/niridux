@@ -9,4 +9,9 @@ curl -L -o ./netbird_${latest_version}.tar.gz https://github.com/netbirdio/netbi
 tar xzf ./netbird_${latest_version}.tar.gz
 mv netbird /usr/bin/netbird
 chmod +x /usr/bin/netbird
+
+# Netbird UI
 rpm --install --nosignature --nodeps https://github.com/netbirdio/netbird/releases/download/v${latest_version}/netbird-ui_${latest_version}_linux_amd64.rpm
+
+netbird service install || true
+netbird service start || true
