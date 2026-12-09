@@ -63,6 +63,15 @@ modules:
         - oo7-cli
         - chezmoi
         - atuin
+        - bat
+        - eza
+        - fd-find
+        - ripgrep
+        - lazygit
+        - zoxide
+        - jq
+        - btop
+        - tldr
 
     remove:
       packages:
