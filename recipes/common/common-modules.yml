@@ -89,3 +89,6 @@ modules:
     scripts:
       - pio-udevrules.sh
 
+  # Install brew
+  - type: brew
+
