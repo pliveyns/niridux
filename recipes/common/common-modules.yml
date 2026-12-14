@@ -70,9 +70,11 @@ modules:
         - lazygit
         - zoxide
         - jq
+        - yq
         - btop
         - tldr
         - inxi
+        - speech-dispatcher
 
     remove:
       packages:
