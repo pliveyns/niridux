@@ -13,8 +13,8 @@ echo "Installing: ${bin}"
 cd /tmp
 wget $url
 tar xvf $bin*
-mv $bin /usr/local/bin/
-chmod +x /usr/local/bin/$bin
+mv $bin /usr/bin/
+chmod +x /usr/bin/$bin
 cd /
 
 echo "---"
