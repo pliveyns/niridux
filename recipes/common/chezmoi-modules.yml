@@ -1,7 +1,7 @@
 type: chezmoi
 # Git repository to initialize
 #repository: "https://example.org/user/dotfiles" # Required - Default: n/a  - Expects type: string
-repository: "git@codeberg.org:pliveyns/dotfiles.git"
+repository: "git@codeberg.org:pliveyns/niriduxdots.git"
 # Whether to enable the modules services globally for all users, if false users need to enable services manually
 all-users: false # Optional - Default: true - Expects type: boolean
 # Dotfiles will be updated with this interval
