@@ -79,6 +79,7 @@ modules:
         - speech-dispatcher
         - speech-dispatcher-utils
         - gdu
+        - fastfetch
 
     remove:
       packages:
