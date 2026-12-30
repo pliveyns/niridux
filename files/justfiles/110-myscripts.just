@@ -57,11 +57,6 @@ toolbox-iotbox:
     toolbox create -y -i ghcr.io/pliveyns/iotbox-cli -c iotbox
   fi
 
-# Set firefox as default default browser
-[group('MyJusts')]
-default-browser-firefox:
-  xdg-settings set default-web-browser org.mozilla.firefox.desktop
-
 # Run the ansible postinstalscript
 [group('MyJusts')]
 postinstall:
@@ -86,21 +81,6 @@ libvirt-workaround:
   sudo virsh net-start default
   sudo restorecon -R /var/lib/libvirt/
   sudo restorecon -R /var/log/libvirt/
-
-# Workaround for dms-greeter
-[group('MyJusts')]
-dms-greeter-workaround:
-  #!/bin/sh
-  getent group greeter > /dev/null || sudo groupadd -r greeter
-  getent passwd greeter > /dev/null || sudo useradd -r -g greeter -d /var/lib/greeter -s /bin/bash -c "System Greeter" greeter
-  sudo mkdir -p /var/lib/greeter
-  sudo chown greeter:greeter /var/lib/greeter
-
-# Workaround for rtkit
-[group('MyJusts')]
-rtkit-workaround:
-  #!/bin/bash
-  getent passwd rtkit > /dev/null || sudo useradd -r -d / -s /usr/sbin/nologin -c "RealtimeKit" rtkit
 
 # Initialize netbird
 [group('MyJusts')]
