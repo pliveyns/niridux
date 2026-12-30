@@ -25,9 +25,11 @@ modules:
       cleanup: true
       copr:
         - lihaohong/yazi
+        - atim/starship
     install:
       packages:
         - yazi
+        - starship
         - glibc-langpack-en
         - langpacks-en_GB
         - distrobox
