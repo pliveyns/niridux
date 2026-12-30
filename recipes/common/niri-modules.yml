@@ -37,4 +37,5 @@ modules:
         - rsms-inter-fonts
         - rsms-inter-vf-fonts
         - cava
+        - xdg-desktop-portal-gnome
 
