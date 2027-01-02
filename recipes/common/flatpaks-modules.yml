@@ -5,6 +5,10 @@ modules:
       - scope: system
         notify: true
         install:
+          # Themes
+          - org.gtk.Gtk3theme.adw-gtk3
+          - org.gtk.Gtk3theme.adw-gtk3-dark
+
           # Internet
           - app.zen_browser.zen
           - io.gitlab.librewolf-community
@@ -13,7 +17,6 @@ modules:
           # Photo, Music & Video
           - org.gnome.Loupe
           - org.gnome.Snapshot
-          - org.gnome.Photos
           - com.github.rafostar.Clapper
           - fr.handbrake.ghb
           - com.spotify.Client
@@ -33,7 +36,7 @@ modules:
           - org.cryptomator.Cryptomator          # Cryptomator Encryption tool
 
           # Messaging
-          - social.whalebird.WhalebirdDesktop    # Whalebird mastodon client
+          - dev.geopjr.Tuba                      # Mastodon client
           - im.riot.Riot                         # Element app; matrix client
           - dev.vencord.Vesktop                  # Discord App
 
